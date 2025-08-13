@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Study Sessions</title>
+    <link rel="stylesheet" href="Group Study Sessions.css">
+</head>
+
+<body>
+    <header>
+        <h1>Group Study Sessions</h1>
+    </header>
+
+    <section class="group-study-form">
+        <h2>Schedule a Group Study Session</h2>
+        <form id="group-study-form">
+            <label for="session-name">Session Name:</label>
+            <input type="text" id="session-name" name="session-name" required>
+
+            <label for="session-date">Date:</label>
+            <input type="date" id="session-date" name="session-date" required>
+
+            <label for="session-time">Time:</label>
+            <input type="time" id="session-time" name="session-time" required>
+
+            <label for="participant-emails">Invite Participants (emails):</label>
+            <input type="text" id="participant-emails" name="participant-emails"
+                placeholder="Separate emails with commas" required>
+
+            <button type="submit">Schedule Session</button>
+        </form>
+    </section>
+
+    <section class="chat-section">
+   <img src="images.png" alt="">
+        <div id="chat-window">
+            <!-- Chat messages will appear here -->
+        </div>
+        <form id="chat-form">
+            <input type="text" id="chat-message" placeholder="Type a message..." required>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <section class="file-sharing">
+        <h2>Share Study Materials</h2> 
+        <form id="file-upload-form">
+            <input type="file" id="file-upload" name="file-upload" accept=".pdf,.doc,.docx,.txt,.jpg,.png">
+            <button type="submit">Upload</button>
+        </form>
+        <div id="shared-files">
+            <!-- Shared files will be listed here -->
+        </div>
+    </section>
+
+    <section id="session-link-section" style="display: none;">
+        <h3>Your Group Study Session Link</h3>
+        <p>Share this link with your classmates to join the session:</p>
+        <p><a href="#" id="session-link" target="_blank"></a></p>
+    </section>
+
+
+    <script src="Group Study Sessions.js"></script>
+</body>
+
+</html>

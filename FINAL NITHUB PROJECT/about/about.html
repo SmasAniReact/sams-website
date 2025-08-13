@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDY HUB</title>
+    <link rel="stylesheet" href="about.css">
+</head>
+
+<body>
+    <!-- 
+    Author: Nikul Ram
+    This page displays the user's profile information.
+    It includes the user's username and email address.
+    -->
+
+    <!-- Header section with navigation links -->
+    <header>
+        <h1>STUDY HUB</h1>
+    </header>
+    <!-- Main content section where profile details will be displayed -->
+
+    <!-- JavaScript to handle loading the user profile -->
+    <script>
+        // Event listener to load the profile details on page load
+        document.addEventListener('DOMContentLoaded', function () {
+            loadProfile();
+        });
+
+        // Function to load user profile details from the server
+        function loadProfile() {
+            fetch('php/getUserProfile.php')
+                .then(response => response.json())
+                .then(data => {
+                    if (data.username && data.email) {
+                        document.getElementById('study hub Details').innerHTML = `
+                            <p><strong>Username:</strong> ${data.username}</p>
+                            <p><strong>Email:</strong> ${data.email}</p>
+                        `;
+                    } else {
+                        document.getElementById('profileDetails').innerHTML = '<p>Error loading profile information.</p>';
+                    }
+                })
+                .catch(error => {
+                    document.getElementById('profileDetails').innerHTML = '<p>Error loading profile information.</p>';
+                });
+        }
+    </script>
+
+    <!-- Footer section with copyright information -->
+    <footer>
+        <p>
+        <h2>meaning of study hub</h2>
+        It is a place where students meet for study groups, dialogue, exploration,
+        conferences and career guidance.
+        <h2> Inspiration</h2>
+        As students, learning is one of our biggest priorities. However, no matter how much we might enjoy a subject,
+        staring at a textbook for long periods of time is sometimes extremely tedious. Which makes focusing hard.
+        However,
+        with the creation of StudyHub, our inspiration came in the form of Wordle, a rampant popular and simple word
+        game which we found to be fun to play.
+        Hence we incorporated the elements of Wordle into studying. We created an adaptation of Wordle, called
+        chemordle, to make studying more fun.
+        Along with that, we also added organizational tools lie a to-do list, sticky notes, and a pomodoro timer to
+        ensure students can make the most out of their study time.......!
+        <h2>What it does</h2>
+        The StudyHub is a studying tool for students to practice their knowledge and develop good study habits.
+        Our website will use effective and engaging study methods such as Wordle in order to test user knowledge in a
+        more interactive manner comparatively to traditional studying methods.
+        It also encourages users to develop organizational skills, and with an easy to use design, its accessible for
+        everyone......!
+
+        </p>
+    </footer>
+</body>
+
+</html>

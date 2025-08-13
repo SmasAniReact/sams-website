@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Assignment Tracker</h1>
+        <form id="assignment-form">
+            <input type="text" id="assignment-name" placeholder="Assignment Name" required>
+            <input type="date" id="due-date" required>
+            <button id="assign" type="submit">Add Assignment</button>
+        </form>
+        <button id="enable-notifications">Enable Notifications</button>
+        <div id="assignment-list"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

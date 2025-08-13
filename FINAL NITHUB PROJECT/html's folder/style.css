@@ -1,0 +1,116 @@
+button {
+    padding: 10px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+#enable-notifications {
+    background-color: #007bff;
+}
+
+#enable-notifications:hover {
+    background-color: #0056b3;
+}
+body {
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(
+        0deg,
+        rgb(253, 157, 128)0%,
+        rgb(232, 253, 45)30%,
+        rgb(253, 45, 253)100%
+       
+     );/*background:hsl(240,100%,60%); */
+     background-repeat: no-repeat;
+     overflow: hidden;
+}
+
+.container {
+    width: 80%;
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 40px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="text"],
+input[type="date"] {
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#assign {
+    padding: 10px;
+    background: linear-gradient(
+        0deg,
+        rgb(253, 157, 128)0%,
+        rgb(245, 255, 152)30%,
+        rgb(253, 45, 253)100%
+       
+     );/*background:hsl(240,100%,60%); */
+    color: black;
+    font-weight: 700;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+button:hover {
+    background-color: #0b6b13;
+}
+
+.assignment {
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+#assignment-name{
+    background-color: white;
+}
+#enable-notifications{
+    background-color: #0056b3;
+    padding: 10px;
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#enable-notifications:hover{
+    background-color: #002d5e;
+}

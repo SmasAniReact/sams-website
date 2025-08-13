@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    box-sizing: border-box;
+}
+.container{
+   width:100%; 
+   min-height:100vh;
+   background: linear-gradient(
+        0deg,
+        rgb(128, 253, 205)0%,
+        rgb(45, 211, 253)30%,
+        rgb(253, 45, 253)100%
+       
+     );/*background:hsl(240,100%,60%); */
+   padding: 10px;
+   margin: 0 auto;
+       
+}
+
+ .goals{
+    width: 100%;
+max-width: 640px;
+background-color:#fff;
+margin: 0 auto;
+padding:40px 30px 70px;
+border-radius: 7px;
+margin-top: 50px;
+
+}
+.goals h2 img{
+  width:90px; 
+  margin-left: 120px;
+margin-bottom: 5px;
+border-radius: 80px;
+object-fit: cover;
+}
+
+.row{
+ display: flex;  
+ align-items: center;
+justify-content: space-between;
+ /* background: #edeef0;  */
+ 
+}
+.row input{
+    padding: 20px 60px;
+    border-radius: 30px;
+   /* box-shadow:2px 2px 5px #ff5945 ; */
+   border-color: grey;
+   font-size: 20px;
+   outline: grey;
+   
+}
+
+.row button{
+    padding: 20px;
+    font-size: 2em;
+    font-weight: 900;
+    background-color:#ff5945;
+    /* outline: #4e085f; */
+    border: none;
+    border-radius: 10px;
+}
+
+ul li{
+    list-style: none;
+    font-size: 17px; 
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li::before{
+    content:'';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top:12px;
+    left:8px;
+}
+ul li.checked{
+    color: #555;
+    text-decoration: line-through;
+}
+
+ul li.checked::before{
+    border-radius: 50%;
+    background-image: url(checked.jpg);
+    content:'';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+   
+    background-size: cover;
+    background-size: 30px;
+    background-position: center;
+    top:12px;
+    left:8px;
+    
+}
+
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color:#555;
+    line-height:40px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+ul li span:hover{
+    background:#edeef0;
+}
+
+#set:hover{
+    background-color: #ac351e
+}
+
+.goal-form, .goal-list, .motivational-messages {
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.motivational-messages {
+    text-align: center;
+    font-style: italic;}
+
+
+ 
+ 

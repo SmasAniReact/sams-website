@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    box-sizing: border-box;
+}
+.container{
+   width:100%; 
+   min-height:100vh;
+   background:linear-gradient(135deg, #153677, #4e085f);
+   padding: 10px;
+   margin: 0 auto;
+       
+}
+
+ .todo{
+    width: 100%;
+max-width: 540px;
+background-color:#fff;
+margin: 0 auto;
+padding:40px 30px 70px;
+border-radius: 7px;
+margin-top: 50px;
+
+}
+.todo h2 img{
+  width:40px; 
+  margin-left: 10px;
+}
+
+.row{
+ display: flex;  
+ align-items: center;
+justify-content: space-between;
+ /* background: #edeef0;  */
+ 
+}
+.row input{
+    padding: 20px 60px;
+    border-radius: 30px;
+   /* box-shadow:2px 2px 5px #ff5945 ; */
+   border-color: grey;
+   font-size: 20px;
+   outline: grey;
+   
+}
+
+.row button{
+    padding: 20px;
+    font-size: 1em;
+    font-weight: 700;
+    background-color:#ff5945;
+    /* outline: #4e085f; */
+    border: none;
+    border-radius: 10px;
+}
+
+ul li{
+    list-style: none;
+    font-size: 17px; 
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li::before{
+    content:'';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top:12px;
+    left:8px;
+}
+ul li.checked{
+    color: #555;
+    text-decoration: line-through;
+}
+
+ul li.checked::before{
+    border-radius: 50%;
+    background-image: url(checked.jpg);
+    content:'';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+   
+    background-size: cover;
+    background-size: 30px;
+    background-position: center;
+    top:12px;
+    left:8px;
+    
+}
+
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color:#555;
+    line-height:40px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+ul li span:hover{
+    background:#edeef0;
+}
+
+#add:hover{
+    background-color: #ac351e
+}
+ 

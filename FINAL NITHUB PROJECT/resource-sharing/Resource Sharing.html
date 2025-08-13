@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resource Library</title>
+    <link rel="stylesheet" href="Resource Sharing.css">
+</head>
+<body>
+    <header>
+        <h1>Resource Library</h1>
+    </header>
+
+    <section class="upload-section">
+        <h2>Upload Study Materials</h2>
+        <form id="upload-form">
+            <label for="resource-name">Resource Name:</label>
+            <input type="text" id="resource-name" name="resource-name" required>
+            
+            <label for="resource-category">Category:</label>
+            <select id="resource-category" name="resource-category" required>
+                <option value="">Select A Category</option>
+                <option value="Math">Math</option>
+                <option value="Science">Science</option>
+                <option value="History">History</option>
+                <option value="English">English</option>
+                <option value="Yoruba">Yoruba</option>
+                <option value="Civic Education">Civic Education</option>
+                <option value="Physcis">Physcis</option>
+                <option value="Litrature-In English">Litrature-In-English</option>
+                <option value="Biology">Biology</option>
+                <option value="Christain-religion-studies">Christain-Religion-Studies</option>
+                <option value="Futher-maths">Futher-maths</option>
+                <option value="introduction to my project in nithub ">ntroduction to my project in nithub</option>
+                <option value="cultural-and cretavie art ">cultural-and cretavie art </option>
+                <!-- Add more categories as needed -->
+            </select>
+            <label for="resource-file">Upload File:</label>
+            <input type="file" id="resource-file" name="resource-file" accept=".pdf,.doc,.docx,.txt,.jpg,.png" required>
+            
+            <button type="submit">Upload</button>
+        </form>
+    </section>
+
+    <section class="search-section">
+        <h2>Search Resources</h2>
+        <input type="text" id="search-input" placeholder="Search by keyword...">
+        <button id="search-button">Search</button>
+    </section>
+
+    <section class="resources-section">
+        <h2>Resources</h2>
+        <div id="resources-list">
+            <!-- Uploaded resources will appear here -->
+        </div>
+    </section>
+
+    <script src="Resource Sharing.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+/* styles.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* background-color: #f4f4f4; */ 
+    background: linear-gradient(
+        0deg,
+        rgb(128, 253, 205)0%,
+        rgb(45, 211, 253)30%,
+        rgb(253, 45, 253)100%
+       
+    )
+  }
+
+header {
+    background-color: #ff5945;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.planner-form, .calendar-view {
+    /* padding: 20px;
+    margin: 20px auto;
+    width: 100%;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); */
+    border-radius: 5px;
+    border: 2px solid rgb(236, 225, 225);
+      padding: 20px 28px;
+      max-width: 700px;
+      margin: auto;
+      margin-block: 50px;
+      border-radius: 5px;
+      background-color: #f6ebeb;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+}
+
+input, button {
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #ff5945;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ac351e;
+}
+
+#calendar {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-gap: 10px;
+   
+}
+
+
+.day {
+    padding: 15px;
+    background-color: #e4e4e4;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.day:hover {
+    background-color: #ac351e; 
+}
+#subject{
+    background-color: #ffc8c2;
+}
+
+#topic{
+    background-color: #ffc8c2;
+}
+
+#date{
+    background-color: #ffc8c2;
+}
+
+#time{
+    background-color: #ffc8c2;
+}

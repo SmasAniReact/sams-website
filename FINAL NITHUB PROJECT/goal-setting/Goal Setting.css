@@ -1,0 +1,90 @@
+/* styles.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(
+        0deg,
+        rgb(26, 236, 36)0%,
+        rgb(14, 57, 199)30%,
+        rgb(194, 2, 130)100%
+       
+    )
+}
+
+header {
+    background-color: #ff5945;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.goal-form, .goal-list, .motivational-messages {
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.motivational-messages {
+    text-align: center;
+    font-style: italic;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+}
+
+input, button {
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color:#ff5945;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f3250e;
+}
+
+.goal {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #e4e4e4;
+    border-radius: 5px;
+}
+
+.progress-bar {
+    height: 20px;
+    background-color: #f3250e;
+    border-radius: 5px;
+}
+
+#goal{
+background-color: #ffb1a8;
+}
+#progress{
+    background-color: #ffb1a8;nnnnnnnnn
+}
+
+
+#target-date{background-color: #ffb1a8;
+}
+
+
+

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>group-two #To-do list</title>
+  <link rel="stylesheet"  href="goal-setter.css">
+  
+  
+</head>
+<body>
+  <h1  style="text-align: center; background-color: #e6a314;">Goal-achiever system</h1>
+     <div class="container">
+      <div class="goals">
+     <h2 style="margin-bottom: 40px;font-size: 2em;" >Goal-setting  <img src="image.png"></h2>
+     <div class="row">
+      <input type="text" id="input-box" placeholder="Set your goals"> 
+    <button id="set" onclick="addTask()"><b>Set</b></button>
+   </div>
+  
+      <ul id="list-container">
+ <!-- <li class="checked">Task 1</li>
+ <li>Task 2</li>
+ <li>Task 3</li>  -->
+    </ul> 
+    <hr>   
+     </div>
+    </div>
+    <section class="motivational-messages">
+      <h2>Motivational Messages</h2>
+      <div id="motivation">
+          <!-- Messages will be displayed here -->
+      </div>
+  </section>
+    <script src="goal.js"></script>
+</body>
+</html>
